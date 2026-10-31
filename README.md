@@ -1,17 +1,6 @@
 # Python DSA Practice
 
-A single, organized workspace consolidating **all** your Python Data Structures & Algorithms
-material in one place, grouped by topic (not by the repo it came from).
-
-Source repos merged in:
-
-- `Python-Data-Structures`
-- `Python-Playground`
-- `Estructura de Datos`
-- `Heap-Visualizer`
-- `MazeGame`
-
-> Numeric Methods repos were intentionally left out (kept as their own separate repos).
+Python data structures and algorithms practice, organized by topic.
 
 ---
 
@@ -19,7 +8,7 @@ Source repos merged in:
 
 ```
 python-dsa/
-├── data-structures/   # implementations + problems, one folder per structure
+├── data-structures/
 │   ├── arrays/
 │   ├── linked-lists/
 │   ├── stacks/
@@ -30,17 +19,18 @@ python-dsa/
 │   └── graphs/
 ├── algorithms/
 │   ├── sorting/
+│   ├── search/
 │   └── math/
-├── basics/            # Python 101 fundamentals
+├── basics/
 ├── exercises/
-│   ├── exams/         # 1st-midterm problems
-│   ├── contests/      # Concurso P2 problems
+│   ├── exams/
+│   ├── contests/
 │   └── general/
 ├── projects/
 │   ├── spell-checker/
 │   ├── heap-visualizer/
 │   └── maze-game/
-└── duplicates/        # byte-identical extra copies preserved (see below)
+└── duplicates/
 ```
 
 ---
@@ -63,9 +53,10 @@ python-dsa/
 
 ### algorithms/
 - **sorting/** — bubble, insertion, merge, quick, selection sort.
+- **search/** — binary search.
 - **math/** — `sieve_of_eratosthenes.py`, `lok.py` (prime sieve variant).
 
-### basics/  (Python 101)
+### basics/
 - `OddNumber.py`, `palindrome.py`, `reverseString.py`, `sumDigits.py`.
 
 ### exercises/
@@ -87,14 +78,7 @@ python-dsa/
 
 ## About `duplicates/`
 
-Your three DSA repos contained many files that are **byte-for-byte identical**
-(e.g. the five sorting algorithms, the 1st-midterm and contest problems, `stack.py`,
-`hashmap.py`, the tree notebooks, and the spell-checker word list all appear verbatim in
-more than one repo). Per your request nothing was deleted, but to keep the practice tree
-clean, one canonical copy lives in its topic folder and the identical extras are preserved
-under `duplicates/<source-repo>/...`.
-
-**This folder is safe to delete** if you don't want the redundant copies.
+Contains identical copies kept during consolidation. The canonical version of each file lives in its topic folder above; `duplicates/` mirrors the original layout. Can be deleted if the redundant copies are not needed.
 
 ---
 
@@ -107,7 +91,7 @@ pip install pygame
 ```
 
 - `projects/heap-visualizer/` — `pygame`
-- `projects/maze-game/` — `pygame` (per the original `requirements.txt`)
+- `projects/maze-game/` — `pygame`
 
 Everything else is standard library + Jupyter notebooks (run with `jupyter notebook` /
 VS Code).
