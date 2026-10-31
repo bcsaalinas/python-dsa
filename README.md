@@ -75,8 +75,13 @@ python-dsa/
 
 ### projects/
 - **spell-checker/** — `corrector.py`, `test_corrector.py`, `Untitled.ipynb`, `lemario.txt` (word list).
-- **heap-visualizer/** — `main.py` + `max_heap.py` (pygame max-heap visualizer).
+- **heap-visualizer/** — `main.py` + `max_heap.py` (pygame max-heap visualizer, array-based, built without `heapq`).
+  - Controls: `I` insert random value, `E` extract max, `R` reset.
+  - `python3 max_heap.py` tests the heap; `python3 main.py` runs the visualizer.
 - **maze-game/** — `maze_visualizer.py`, `mazevis.py` (BFS/DFS solver) + `laberinto*.in.txt` input mazes.
+  - Run: `python3 maze_visualizer.py laberinto_1.in.txt` (omit the filename to use `DEFAULT_FILES`).
+  - CLI solver: `python3 mazevis.py` prints BFS/DFS traversals + reconstructed path.
+  - Maze format: first line `rows columns`, then `rows` lines of `A` (start), `B` (goal), `1` (floor), `0` (wall).
 
 ---
 
@@ -113,5 +118,5 @@ VS Code).
 
 - **Scripts** (most files): `python3 <path/to/file.py>`
 - **Notebooks** (`.ipynb`): open in Jupyter / VS Code.
-- **Heap visualizer**: `python3 projects/heap-visualizer/main.py`
-- **Maze solver**: `python3 projects/maze-game/maze_visualizer.py` (loads a `laberinto*.in.txt`).
+- **Heap visualizer**: `python3 projects/heap-visualizer/main.py` (keys: `I`/`E`/`R`).
+- **Maze solver**: `python3 projects/maze-game/maze_visualizer.py laberinto_1.in.txt`.
