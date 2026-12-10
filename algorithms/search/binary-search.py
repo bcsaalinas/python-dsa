@@ -11,7 +11,7 @@ def binary_search(arr,target):
             first = midpoint + 1
         elif [midpoint] > target: 
             last = midpoint - 1
-    return None 
+    return None #return none 
 
 # test cases
 arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
