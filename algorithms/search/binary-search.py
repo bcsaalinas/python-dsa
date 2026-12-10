@@ -1,19 +1,17 @@
 # assuming we get a sorted array of integers
-def binary_search(arr, target):
-    bottom = 0  # first index
-    top = len(arr) - 1  # last index
+def binary_search(arr,target):
+    first = 0 #first element in the list
+    last = len(arr) -1 #last element in the list 
 
-    # loop until our bottom is less than or equal to our top
-    while bottom <= top:
-        mid = int((top + bottom) / 2)
-        if arr[mid] == target:
-            return f"[{mid}]"
-        elif arr[mid] < target:
-            bottom = mid + 1  # exclude all positions lower than mid
-        elif arr[mid] > target:
-            top = mid - 1  # exclude all positions higher than mid
-    return "Not found", -1
-
+    while first <= last:
+        midpoint = (first + last) // 2 # // rounds up to an int the division
+        if arr[midpoint] == target : 
+            return midpoint
+        elif arr[midpoint] < target: 
+            first = midpoint + 1
+        elif [midpoint] > target: 
+            last = midpoint - 1
+    return None 
 
 # test cases
 arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
