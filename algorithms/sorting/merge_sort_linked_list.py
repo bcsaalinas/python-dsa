@@ -147,18 +147,32 @@ def merge_sort(linked_list):
 def split(linked_list):
     #split a linked list with a midpoint to sublists
     
+    #if there is no linkedlist object, or if the list is empty
+    
     if linked_list == None or linked_list.head == None: 
+        #if we cant divide the list
+        #keep what we recieved on left
+        #return None on right 
+
         left_half = linked_list
         right_half = None
         return left_half, right_half
     else:
+        #find the node at the midpoint of the list
         size = linked_list.size()
-        mid = size//2 
+        mid = size//2
         mid_node = linked_list.node_at(mid -1)
+
+        #left half references the complete list
+        #right half is a new list 
 
         left_half = linked_list
         right_half = LinkedList()
+
+
+        #put the head of the new list at the node next to the mid 
         right_half.head = mid_node.next
+        #put the mid node as the tail of the left list 
         mid_node.next = None 
 
         return left_half, right_half
@@ -172,8 +186,11 @@ def merge(left, right):
 
     current = new.head
 
+
+    #make references for the nodes both on left and right 
     left_head = left.head
     right_head = right.head
+
 
     while left_head or right_head:
         # if we finished traversing the left list
@@ -186,6 +203,8 @@ def merge(left, right):
         elif right_head is None: 
             current.next = left_head
             left_head = left_head.next
+
+        #the two lists havent been traversed fully
         else:
             left_data = left_head.data
             right_data = right_head.data
